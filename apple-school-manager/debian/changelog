@@ -1,3 +1,11 @@
+univention-apple-school-manager-connector (6.1.0) unstable; urgency=medium
+
+  * Map schools to existing Apple School Manager locations with
+    location_id and location_name in /etc/asm-connections.json
+    Issue univention/dev/education/apple-school-manager#25
+
+ -- Jürn Brodersen <brodersen@univention.de>  Wed, 16 Dec 2026 11:04:38 +0100
+
 univention-apple-school-manager-connector (6.0.1) unstable; urgency=medium
 
   * Ship the ECDSA host key of upload.appleschoolcontent.com, the server

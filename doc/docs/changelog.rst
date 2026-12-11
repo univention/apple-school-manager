@@ -10,6 +10,28 @@ Changelog
 
 This chapter lists the changes of every released version of the app.
 
+.. _changelog-v6.0.1:
+
+v6.0.1
+======
+
+* The upload to *Apple School Manager* failed with an SSH exception,
+  because the SFTP server no longer offers the host key algorithm
+  of the RSA host key that the app shipped.
+  The file :file:`/etc/asm_public_key` now contains the ECDSA host key
+  of the server.
+
+  If you changed the file,
+  the update keeps your version
+  and saves the new host key in :file:`/etc/asm_public_key.dpkg-dist`.
+  In that case, replace the file with the new version:
+
+  .. code-block:: console
+     :caption: Use the host key from the update
+     :name: changelog-v6.0.1-host-key-listing
+
+     $ mv /etc/asm_public_key.dpkg-dist /etc/asm_public_key
+
 .. _changelog-v6.0.0:
 
 v6.0.0 (2026-10-19)

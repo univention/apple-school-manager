@@ -1,3 +1,11 @@
+univention-apple-school-manager-connector (6.0.1) unstable; urgency=medium
+
+  * Ship the ECDSA host key of upload.appleschoolcontent.com, the server
+    no longer accepts ssh-rsa signatures for its RSA host key
+    Issue univention/dev/education/apple-school-manager#31
+
+ -- Jürn Brodersen <brodersen@univention.de>  Mon, 14 Dec 2026 14:41:12 +0100
+
 univention-apple-school-manager-connector (6.0.0) unstable; urgency=medium
 
   * Bug #56486: Synchronize to several Apple School Manager accounts;

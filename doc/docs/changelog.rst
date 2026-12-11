@@ -24,6 +24,12 @@ v6.1.0
   then the synchronization doesn't start.
   See :ref:`Use existing locations in Apple School Manager <configuration-locations>`.
 
+* The upload to *Apple School Manager* failed with an SSH exception,
+  because the SFTP server no longer offers the host key algorithm
+  of the RSA host key that the app shipped.
+  The file :file:`/etc/asm_public_key` now contains the ECDSA host key
+  of the server.
+
 .. _changelog-v6.0.0:
 
 v6.0.0 (2026-10-19)

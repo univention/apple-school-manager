@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Apple School Manager Connector 5.1.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 08:54+0100\n"
+"POT-Creation-Date: 2026-11-06 11:16+0000\n"
 "PO-Revision-Date: 2026-10-30 13:56+0100\n"
 "Last-Translator: Univention GmbH <packages@univention.de>\n"
 "Language: de\n"
@@ -69,10 +69,10 @@ msgstr ""
 #: ../../configuration.rst:30
 msgid ""
 ":ref:`configuration-details` describes optional settings, such as "
-"anonymization, LDAP filters, and existing locations."
+"anonymization and LDAP filters."
 msgstr ""
-":ref:`configuration-details` beschreibt optionale Einstellungen wie "
-"Anonymisierung, LDAP-Filter und existierende Standorte."
+":ref:`configuration-details` beschreibt optionale Einstellungen, wie "
+"Anonymisierung und LDAP-Filter."
 
 #: ../../configuration.rst:35
 msgid ""
@@ -81,10 +81,10 @@ msgid ""
 "email address. *Apple School Manager* can't create an account for a user "
 "without one. See :ref:`configuration-email`."
 msgstr ""
-":term:`Apple School Manager` verwendet die E-Mail-Adresse eines Benutzers"
-" als *Apple Account*. Stellen Sie sicher, dass jeder synchronisierte "
-"Benutzer eine primäre E-Mail-Adresse hat. *Apple School Manager* kann für"
-" Benutzer ohne primäre E-Mail-Adresse kein Konto erstellen. Siehe :ref"
+":term:`Apple School Manager` verwendet die E-Mailadresse eines Benutzers "
+"als *Apple Account*. Stellen Sie sicher, dass jeder synchronisierte "
+"Benutzer eine primäre E-Mailadresse hat. *Apple School Manager* kann für "
+"Benutzer ohne primäre E-Mailadresse kein Konto erstellen. Siehe :ref"
 ":`configuration-email`."
 
 #: ../../configuration.rst:43
@@ -137,7 +137,7 @@ msgstr ""
 msgid "Complete example of :file:`/etc/asm-connections.json`"
 msgstr "Vollständiges Beispiel für :file:`/etc/asm-connections.json`"
 
-#: ../../configuration.rst:103
+#: ../../configuration.rst:99
 msgid ""
 "A student or teacher who belongs to several schools appears only once in "
 "an upload to an account. The upload includes only the schools that refer "
@@ -153,7 +153,7 @@ msgstr ""
 "Konto. Einstellungen für Schüler und Lehrer gelten pro Konto. "
 "Einstellungen für Klassen und LDAP-Filter gelten pro Schule."
 
-#: ../../configuration.rst:111
+#: ../../configuration.rst:107
 msgid ""
 "For every setting, the connector uses the value from the "
 ":envvar:`accounts` or :envvar:`schools` sections, then the value from the"
@@ -164,7 +164,7 @@ msgstr ""
 "dem Abschnitt :envvar:`defaults` und anschließend die integrierte "
 "Voreinstellung."
 
-#: ../../configuration.rst:116
+#: ../../configuration.rst:112
 msgid ""
 "The connector app installation creates the file with read permission for "
 "the ``root`` user only. The connector reads the file at the start of each"
@@ -176,11 +176,11 @@ msgstr ""
 " Laufs. Daher wird eine Änderung mit der nächsten Synchronisierung "
 "wirksam. Er prüft die vollständige Datei, bevor er etwas hochlädt."
 
-#: ../../configuration.rst:125
+#: ../../configuration.rst:121
 msgid "Upload behavior when problems occur"
 msgstr "Verhalten beim Hochladen im Fehlerfall"
 
-#: ../../configuration.rst:127
+#: ../../configuration.rst:123
 msgid ""
 "The following problems stop the run with an error message that names the "
 "file and the entry:"
@@ -188,33 +188,33 @@ msgstr ""
 "Die folgenden Probleme brechen den Lauf mit einer Fehlermeldung ab, die "
 "die Datei und den Eintrag nennt:"
 
-#: ../../configuration.rst:130
+#: ../../configuration.rst:126
 msgid "A missing file, or a file without an account or a school."
 msgstr "Eine fehlende Datei oder eine Datei ohne Konto oder ohne Schule."
 
-#: ../../configuration.rst:132
+#: ../../configuration.rst:128
 msgid "A missing or unknown key, or a value of the wrong type."
 msgstr "Ein fehlender oder unbekannter Schlüssel oder ein Wert vom falschen Typ."
 
-#: ../../configuration.rst:134
+#: ../../configuration.rst:130
 msgid "A school that refers to an account that the file doesn't define."
 msgstr "Eine Schule, die auf ein Konto verweist, das die Datei nicht definiert."
 
-#: ../../configuration.rst:136
+#: ../../configuration.rst:132
 msgid "A missing or empty password file."
 msgstr "Eine fehlende oder leere Passwortdatei."
 
-#: ../../configuration.rst:138
+#: ../../configuration.rst:134
 msgid "A username that appears for more than one account."
 msgstr "Ein Benutzername, der bei mehr als einem Konto vorkommt."
 
-#: ../../configuration.rst:140
+#: ../../configuration.rst:136
 msgid "A school that doesn't exist, if the file has the entry ``*``."
 msgstr ""
 "Eine Schule, die nicht existiert, wenn die Datei den Eintrag ``*`` "
 "enthält."
 
-#: ../../configuration.rst:142
+#: ../../configuration.rst:138
 msgid ""
 "A misspelled school would otherwise send its users to the account of that"
 " entry."
@@ -222,48 +222,11 @@ msgstr ""
 "Eine falsch geschriebene Schule würde ihre Benutzer sonst an das Konto "
 "dieses Eintrags senden."
 
-#: ../../configuration.rst:145
+#: ../../configuration.rst:141
 msgid "No account that receives an existing school."
 msgstr "Kein Konto, das eine existierende Schule erhält."
 
-#: ../../configuration.rst:147
-msgid ""
-"A :envvar:`location_id` or :envvar:`location_name` in :envvar:`defaults` "
-"or in the entry ``*``."
-msgstr ""
-"Eine :envvar:`location_id` oder ein :envvar:`location_name` in "
-":envvar:`defaults` oder im Eintrag ``*``."
-
-#: ../../configuration.rst:150
-msgid ""
-"A :envvar:`location_id` that is empty or contains spaces, or a "
-":envvar:`location_name` that is empty or contains only spaces. To use the"
-" default value, omit the key."
-msgstr ""
-"Eine :envvar:`location_id`, die leer ist oder Leerzeichen enthält, oder "
-"ein :envvar:`location_name`, der leer ist oder nur aus Leerzeichen "
-"besteht. Um die Voreinstellung zu verwenden, lassen Sie den Schlüssel "
-"weg."
-
-#: ../../configuration.rst:154
-msgid ""
-"Several schools of one account with the same :envvar:`location_id` and "
-"different values for :envvar:`location_name`."
-msgstr ""
-"Mehrere Schulen eines Kontos mit derselben :envvar:`location_id` und "
-"unterschiedlichen Werten für :envvar:`location_name`."
-
-#: ../../configuration.rst:157
-msgid ""
-"A :envvar:`location_id` that is the abbreviation of another school of the"
-" same account without :envvar:`location_id`, see :ref:`configuration-"
-"locations-shared`."
-msgstr ""
-"Eine :envvar:`location_id`, die das Kürzel einer anderen Schule desselben"
-" Kontos ohne :envvar:`location_id` ist, siehe :ref:`configuration-"
-"locations-shared`."
-
-#: ../../configuration.rst:161
+#: ../../configuration.rst:143
 msgid ""
 "For the following problems, the connector logs a warning and uploads to "
 "the remaining accounts:"
@@ -271,11 +234,11 @@ msgstr ""
 "Bei den folgenden Problemen protokolliert der Connector eine Warnung und "
 "lädt in die übrigen Konten hoch:"
 
-#: ../../configuration.rst:164
+#: ../../configuration.rst:146
 msgid "An account that no school refers to. The account receives no upload."
 msgstr "Ein Konto, auf das keine Schule verweist. Das Konto erhält keinen Upload."
 
-#: ../../configuration.rst:167
+#: ../../configuration.rst:149
 msgid ""
 "A school that doesn't exist, if the file has no entry ``*``. An account "
 "without any existing school receives no upload."
@@ -283,7 +246,7 @@ msgstr ""
 "Eine Schule, die nicht existiert, wenn die Datei keinen Eintrag ``*`` "
 "enthält. Ein Konto ohne existierende Schule erhält keinen Upload."
 
-#: ../../configuration.rst:170
+#: ../../configuration.rst:152
 msgid ""
 "If an upload to one account fails, the connector uploads to the remaining"
 " accounts. It exits with a non-zero status."
@@ -291,11 +254,11 @@ msgstr ""
 "Wenn ein Upload an ein Konto fehlschlägt, lädt der Connector in die "
 "übrigen Konten hoch. Er beendet sich mit einem Status ungleich null."
 
-#: ../../configuration.rst:177
+#: ../../configuration.rst:159
 msgid "Apple School Manager accounts"
 msgstr "Konten in Apple School Manager"
 
-#: ../../configuration.rst:179
+#: ../../configuration.rst:161
 msgid ""
 "The :envvar:`accounts` section assigns a name of your choice to each "
 ":term:`Apple School Manager` account. The name may contain only letters, "
@@ -314,13 +277,13 @@ msgstr ""
 "Connector lädt dann ein separates Archiv in jedes Konto hoch. Jedes "
 "Archiv enthält nur die Schulen, die auf dieses Konto verweisen."
 
-#: ../../configuration.rst:189
+#: ../../configuration.rst:171
 msgid "To add an account, edit :file:`/etc/asm-connections.json` as ``root``:"
 msgstr ""
 "Um ein Konto hinzuzufügen, bearbeiten Sie :file:`/etc/asm-"
 "connections.json` als ``root``:"
 
-#: ../../configuration.rst:191
+#: ../../configuration.rst:173
 msgid ""
 "Store the account SFTP password in a separate file that only ``root`` can"
 " read."
@@ -328,11 +291,11 @@ msgstr ""
 "Speichern Sie das SFTP-Passwort des Kontos in einer separaten Datei, die "
 "nur ``root`` lesen kann."
 
-#: ../../configuration.rst:194
+#: ../../configuration.rst:176
 msgid "To retrieve the password, follow :ref:`installation-credentials`."
 msgstr "Um das Passwort abzurufen, folgen Sie :ref:`installation-credentials`."
 
-#: ../../configuration.rst:197
+#: ../../configuration.rst:179
 msgid ""
 "Each account has separate SFTP credentials and needs a separate password "
 "file. Follow :ref:`installation-configure-credentials` for each account. "
@@ -344,13 +307,13 @@ msgstr ""
 "credentials`. Setzen Sie den Schlüssel ``password_file`` auf den Pfad zur"
 " Passwortdatei des Kontos, zum Beispiel :file:`/etc/asm-north.secret`."
 
-#: ../../configuration.rst:202
+#: ../../configuration.rst:184
 msgid "Add the account to the :envvar:`accounts` section of the settings file."
 msgstr ""
 "Fügen Sie das Konto dem Abschnitt :envvar:`accounts` der "
 "Einstellungsdatei hinzu."
 
-#: ../../configuration.rst:204
+#: ../../configuration.rst:186
 msgid ""
 "Assign at least one school to the account, as described in :ref"
 ":`configuration-school-list`."
@@ -358,7 +321,7 @@ msgstr ""
 "Ordnen Sie dem Konto mindestens eine Schule zu, wie in :ref"
 ":`configuration-school-list` beschrieben."
 
-#: ../../configuration.rst:207
+#: ../../configuration.rst:189
 msgid ""
 "An account entry can contain the keys in :numref:`configuration-accounts-"
 "table`. All keys except :envvar:`username` and :envvar:`password_file` "
@@ -370,110 +333,110 @@ msgstr ""
 ":envvar:`password_file` sind optional. Sie können optionale Schlüssel "
 "auch im Abschnitt :envvar:`defaults` setzen."
 
-#: ../../configuration.rst:213
+#: ../../configuration.rst:195
 msgid "The SFTP username of the *Apple Account*."
 msgstr "Der SFTP-Benutzername des *Apple Account*."
 
-#: ../../configuration.rst ../../configuration.rst:234
-#: ../../configuration.rst:238 ../../configuration.rst:326
-#: ../../configuration.rst:653
+#: ../../configuration.rst ../../configuration.rst:216
+#: ../../configuration.rst:220 ../../configuration.rst:308
+#: ../../configuration.rst:630
 msgid "Required"
 msgstr "Erforderlich"
 
-#: ../../configuration.rst:215 ../../configuration.rst:221
-#: ../../configuration.rst:313 ../../configuration.rst:657
-#: ../../configuration.rst:665
+#: ../../configuration.rst:197 ../../configuration.rst:203
+#: ../../configuration.rst:295 ../../configuration.rst:634
+#: ../../configuration.rst:642
 msgid "Yes"
 msgstr "Ja"
 
-#: ../../configuration.rst:219
+#: ../../configuration.rst:201
 msgid ""
 "The path to the file that contains the SFTP password of the *Apple "
 "Account*."
 msgstr "Der Pfad zur Datei, die das SFTP-Passwort des *Apple Account* enthält."
 
-#: ../../configuration.rst:225
+#: ../../configuration.rst:207
 msgid "Keys of an account entry"
 msgstr "Schlüssel eines Kontoeintrags"
 
-#: ../../configuration.rst:229 ../../configuration.rst:321
+#: ../../configuration.rst:211 ../../configuration.rst:303
 msgid "Key"
 msgstr "Schlüssel"
 
-#: ../../configuration.rst ../../configuration.rst:230
-#: ../../configuration.rst:322 ../../configuration.rst:652
+#: ../../configuration.rst ../../configuration.rst:212
+#: ../../configuration.rst:304 ../../configuration.rst:629
 msgid "Default"
 msgstr "Voreinstellung"
 
-#: ../../configuration.rst:231 ../../configuration.rst:323
+#: ../../configuration.rst:213 ../../configuration.rst:305
 msgid "Description"
 msgstr "Beschreibung"
 
-#: ../../configuration.rst:233
+#: ../../configuration.rst:215
 msgid ":envvar:`username`"
 msgstr ":envvar:`username`"
 
-#: ../../configuration.rst:235
+#: ../../configuration.rst:217
 msgid "See :envvar:`username`."
 msgstr "Siehe :envvar:`username`."
 
-#: ../../configuration.rst:237
+#: ../../configuration.rst:219
 msgid ":envvar:`password_file`"
 msgstr ":envvar:`password_file`"
 
-#: ../../configuration.rst:239
+#: ../../configuration.rst:221
 msgid "See :envvar:`password_file`."
 msgstr "Siehe :envvar:`password_file`."
 
-#: ../../configuration.rst:241
+#: ../../configuration.rst:223
 msgid ":envvar:`email_prepend_domain`"
 msgstr ":envvar:`email_prepend_domain`"
 
-#: ../../configuration.rst:243
+#: ../../configuration.rst:225
 msgid "See :ref:`configuration-email`."
 msgstr "Siehe :ref:`configuration-email`."
 
-#: ../../configuration.rst:245
+#: ../../configuration.rst:227
 msgid ":envvar:`student.anonymize`, :envvar:`staff.anonymize`"
 msgstr ":envvar:`student.anonymize`, :envvar:`staff.anonymize`"
 
-#: ../../configuration.rst:247 ../../configuration.rst:251
+#: ../../configuration.rst:229 ../../configuration.rst:233
 msgid "See :ref:`configuration-anonymization`."
 msgstr "Siehe :ref:`configuration-anonymization`."
 
-#: ../../configuration.rst:249
+#: ../../configuration.rst:231
 msgid ":envvar:`student.anonymize_values`, :envvar:`staff.anonymize_values`"
 msgstr ":envvar:`student.anonymize_values`, :envvar:`staff.anonymize_values`"
 
-#: ../../configuration.rst:253
+#: ../../configuration.rst:235
 msgid ":envvar:`student.person_id_attribute`, :envvar:`staff.person_id_attribute`"
 msgstr ":envvar:`student.person_id_attribute`, :envvar:`staff.person_id_attribute`"
 
-#: ../../configuration.rst:255
+#: ../../configuration.rst:237
 msgid "See :ref:`configuration-person-id`."
 msgstr "Siehe :ref:`configuration-person-id`."
 
-#: ../../configuration.rst:257
+#: ../../configuration.rst:239
 msgid ":envvar:`student.password_policy`"
 msgstr ":envvar:`student.password_policy`"
 
-#: ../../configuration.rst:259
+#: ../../configuration.rst:241
 msgid "See :ref:`configuration-password-policy`."
 msgstr "Siehe :ref:`configuration-password-policy`."
 
-#: ../../configuration.rst:261
+#: ../../configuration.rst:243
 msgid ":envvar:`student.grade_level_attribute`"
 msgstr ":envvar:`student.grade_level_attribute`"
 
-#: ../../configuration.rst:263
+#: ../../configuration.rst:245
 msgid "See :ref:`configuration-grade-level`."
 msgstr "Siehe :ref:`configuration-grade-level`."
 
-#: ../../configuration.rst:268
+#: ../../configuration.rst:250
 msgid "Schools"
 msgstr "Schulen"
 
-#: ../../configuration.rst:270
+#: ../../configuration.rst:252
 msgid ""
 "The :envvar:`schools` section lists the schools to synchronize by their "
 "abbreviation and assigns each of them to an account. The connector only "
@@ -483,7 +446,7 @@ msgstr ""
 "mit ihrem Kürzel auf und ordnet jede von ihnen einem Konto zu. Der "
 "Connector synchronisiert nur Schulen, die der Abschnitt auflistet."
 
-#: ../../configuration.rst:275
+#: ../../configuration.rst:257
 msgid ""
 "To look up the abbreviations, open :menuselection:`School administration "
 "--> Schools` in the :term:`Management UI`. The abbreviation is the name "
@@ -493,7 +456,7 @@ msgstr ""
 "--> Schulen` in der :term:`Management UI`. Das Kürzel ist der Name des "
 "Schulobjekts, zum Beispiel ``gym123``."
 
-#: ../../configuration.rst:279
+#: ../../configuration.rst:261
 msgid ""
 "The entry ``*`` stands for every school that the section doesn't list by "
 "name. With a single account, it synchronizes all schools to that account."
@@ -502,7 +465,7 @@ msgstr ""
 "namentlich aufführt. Bei einem einzigen Konto synchronisiert er alle "
 "Schulen in dieses Konto."
 
-#: ../../configuration.rst:283
+#: ../../configuration.rst:265
 msgid ""
 "If the section lists a school that doesn't exist, the connector stops "
 "before it uploads anything. Otherwise, a misspelled school would go to "
@@ -513,7 +476,7 @@ msgstr ""
 "geschriebene Schule an das Konto des Eintrags ``*`` statt an das gemeinte"
 " Konto."
 
-#: ../../configuration.rst:288
+#: ../../configuration.rst:270
 msgid ""
 "The example in :numref:`configuration-school-list-example-listing` "
 "assigns every school to the ``north`` account. It configures a separate "
@@ -521,13 +484,13 @@ msgid ""
 msgstr ""
 "Das Beispiel in :numref:`configuration-school-list-example-listing` "
 "ordnet jede Schule dem Konto ``north`` zu. Es konfiguriert einen "
-"separaten LDAP-Filter für die Mitarbeiter von ``gym123``."
+"separaten LDAP-Filter für die Mitarbeitenden von ``gym123``."
 
-#: ../../configuration.rst:292
+#: ../../configuration.rst:274
 msgid "Every school to one account, one school with its own LDAP filter"
 msgstr "Jede Schule in ein Konto, eine Schule mit eigenem LDAP-Filter"
 
-#: ../../configuration.rst:304
+#: ../../configuration.rst:286
 msgid ""
 "A school entry can contain the keys in :numref:`configuration-school-"
 "list-table`. All keys except :envvar:`account` are optional. You can also"
@@ -538,94 +501,81 @@ msgstr ""
 "optional. Sie können optionale Schlüssel auch in :envvar:`defaults` "
 "setzen."
 
-#: ../../configuration.rst:310
+#: ../../configuration.rst:292
 msgid ""
 "The name of the account in the :envvar:`accounts` section that receives "
 "the school"
 msgstr "Der Name des Kontos im Abschnitt :envvar:`accounts`, das die Schule erhält"
 
-#: ../../configuration.rst:317
+#: ../../configuration.rst:299
 msgid "Keys of a school entry"
 msgstr "Schlüssel eines Schuleintrags"
 
-#: ../../configuration.rst:325
+#: ../../configuration.rst:307
 msgid ":envvar:`account`"
 msgstr ":envvar:`account`"
 
-#: ../../configuration.rst:327
+#: ../../configuration.rst:309
 msgid "See :envvar:`account`."
 msgstr "Siehe :envvar:`account`."
 
-#: ../../configuration.rst:329
+#: ../../configuration.rst:311
 msgid ":envvar:`course_name_pattern`"
 msgstr ":envvar:`course_name_pattern`"
 
-#: ../../configuration.rst:330 ../../configuration.rst:759
+#: ../../configuration.rst:312 ../../configuration.rst:736
 #, python-brace-format
 msgid "``{ou}-{name}``"
 msgstr "``{ou}-{name}``"
 
-#: ../../configuration.rst:331 ../../configuration.rst:335
+#: ../../configuration.rst:313 ../../configuration.rst:317
 msgid "See :ref:`configuration-course-names`."
 msgstr "Siehe :ref:`configuration-course-names`."
 
-#: ../../configuration.rst:333
+#: ../../configuration.rst:315
 msgid ":envvar:`class_number_empty`"
 msgstr ":envvar:`class_number_empty`"
 
-#: ../../configuration.rst:334 ../../configuration.rst:770
+#: ../../configuration.rst:316 ../../configuration.rst:747
 msgid "``true``"
 msgstr "``true``"
 
-#: ../../configuration.rst:337
+#: ../../configuration.rst:319
 msgid ":envvar:`student.ldap_filter`, :envvar:`staff.ldap_filter`"
 msgstr ":envvar:`student.ldap_filter`, :envvar:`staff.ldap_filter`"
 
-#: ../../configuration.rst:338
+#: ../../configuration.rst:320
 msgid "Empty"
 msgstr "Leer"
 
-#: ../../configuration.rst:339
+#: ../../configuration.rst:321
 msgid "See :ref:`configuration-ldap-filter`."
 msgstr "Siehe :ref:`configuration-ldap-filter`."
 
-#: ../../configuration.rst:341
-msgid ":envvar:`location_id`, :envvar:`location_name`"
-msgstr ":envvar:`location_id`, :envvar:`location_name`"
-
-#: ../../configuration.rst:342
-msgid "The school abbreviation and the display name of the school"
-msgstr "Das Schulkürzel und der Anzeigename der Schule"
-
-#: ../../configuration.rst:343
-msgid "See :ref:`configuration-locations`."
-msgstr "Siehe :ref:`configuration-locations`."
-
-#: ../../configuration.rst:348
+#: ../../configuration.rst:326
 msgid "Defaults"
 msgstr "Voreinstellungen"
 
-#: ../../configuration.rst:350
+#: ../../configuration.rst:328
 msgid ""
 "The :envvar:`defaults` section can contain every optional key of an "
-"account entry and a school entry, except :envvar:`location_id` and "
-":envvar:`location_name`. A value in :envvar:`defaults` applies to every "
-"account or school that doesn't set the key itself."
+"account entry and a school entry. A value in :envvar:`defaults` applies "
+"to every account or school that doesn't set the key itself."
 msgstr ""
 "Der Abschnitt :envvar:`defaults` kann jeden optionalen Schlüssel eines "
-"Konto- und eines Schuleintrags enthalten, außer :envvar:`location_id` und"
-" :envvar:`location_name`. Ein Wert in :envvar:`defaults` gilt für jedes "
-"Konto oder jede Schule, die den Schlüssel nicht selbst setzt."
+"Konto- und eines Schuleintrags enthalten. Ein Wert in :envvar:`defaults` "
+"gilt für jedes Konto oder jede Schule, die den Schlüssel nicht selbst "
+"setzt."
 
-#: ../../configuration.rst:356
+#: ../../configuration.rst:333
 msgid "Anonymize nobody, except the students of the account ``north``"
 msgstr "Niemanden anonymisieren, außer den Schülern des Kontos ``north``"
 
-#: ../../configuration.rst:374
+#: ../../configuration.rst:351
 msgid "Update from an earlier version"
 msgstr "Update von einer früheren Version"
 
-#: ../../configuration.rst:378
+#: ../../configuration.rst:355
 msgid ""
 "Up to *Apple School Manager Connector* version 5.1.1, app settings and "
 "UCR variables held the configuration."
@@ -633,7 +583,7 @@ msgstr ""
 "Bis zur Version 5.1.1 von *Apple School Manager Connector* enthielten "
 "App-Einstellungen und UCR-Variablen die Konfiguration."
 
-#: ../../configuration.rst:381
+#: ../../configuration.rst:358
 msgid ""
 "The update to version 6.0.0 moves their values to the settings file and "
 "removes the UCR variables. You don't need to do anything. The password "
@@ -645,7 +595,7 @@ msgstr ""
 "Das Passwort bleibt in :file:`/etc/asm.secret`, und die Einstellungsdatei"
 " verweist darauf. Das Konto erhält den Namen ``default``."
 
-#: ../../configuration.rst:388
+#: ../../configuration.rst:365
 msgid ""
 ":numref:`configuration-accounts-migration-mapping-table` maps the former "
 "app settings and UCR variables to their corresponding keys in the "
@@ -655,39 +605,39 @@ msgstr ""
 "früheren App-Einstellungen und UCR-Variablen den entsprechenden "
 "Schlüsseln in der Einstellungsdatei zu."
 
-#: ../../configuration.rst:393
+#: ../../configuration.rst:370
 msgid "Former app settings and UCR variables"
 msgstr "Bisherige App-Einstellungen und UCR-Variablen"
 
-#: ../../configuration.rst:397
+#: ../../configuration.rst:374
 msgid "Former setting"
 msgstr "Bisherige Einstellung"
 
-#: ../../configuration.rst:398
+#: ../../configuration.rst:375
 msgid "Key in the settings file"
 msgstr "Schlüssel in der Einstellungsdatei"
 
-#: ../../configuration.rst:400
+#: ../../configuration.rst:377
 msgid "``asm/username``"
 msgstr "``asm/username``"
 
-#: ../../configuration.rst:401
+#: ../../configuration.rst:378
 msgid ":envvar:`accounts.default.username <username>`"
 msgstr ":envvar:`accounts.default.username <username>`"
 
-#: ../../configuration.rst:403
+#: ../../configuration.rst:380
 msgid "``asm/password``"
 msgstr "``asm/password``"
 
-#: ../../configuration.rst:404
+#: ../../configuration.rst:381
 msgid ":envvar:`accounts.default.password_file <password_file>`"
 msgstr ":envvar:`accounts.default.password_file <password_file>`"
 
-#: ../../configuration.rst:406
+#: ../../configuration.rst:383
 msgid "``asm/school_whitelist``"
 msgstr "``asm/school_whitelist``"
 
-#: ../../configuration.rst:407
+#: ../../configuration.rst:384
 msgid ""
 "One entry per school in :envvar:`schools`, or the entry ``*`` if the list"
 " was empty"
@@ -695,29 +645,29 @@ msgstr ""
 "Ein Eintrag pro Schule in :envvar:`schools` oder der Eintrag ``*``, wenn "
 "die Liste leer war"
 
-#: ../../configuration.rst:410
+#: ../../configuration.rst:387
 msgid "``asm/attributes/user/email/prepend_domain``"
 msgstr "``asm/attributes/user/email/prepend_domain``"
 
-#: ../../configuration.rst:411
+#: ../../configuration.rst:388
 msgid ":envvar:`defaults.email_prepend_domain <email_prepend_domain>`"
 msgstr ":envvar:`defaults.email_prepend_domain <email_prepend_domain>`"
 
-#: ../../configuration.rst:413
+#: ../../configuration.rst:390
 #, python-brace-format
 msgid ":samp:`asm/attributes/{ROLE}/anonymize`"
 msgstr ":samp:`asm/attributes/{ROLE}/anonymize`"
 
-#: ../../configuration.rst:414
+#: ../../configuration.rst:391
 msgid ":envvar:`defaults.ROLE.anonymize <student.anonymize>`"
 msgstr ":envvar:`defaults.ROLE.anonymize <student.anonymize>`"
 
-#: ../../configuration.rst:416
+#: ../../configuration.rst:393
 #, python-brace-format
 msgid ":samp:`asm/attributes/{ROLE}/anonymize/{ATTRIBUTE}`"
 msgstr ":samp:`asm/attributes/{ROLE}/anonymize/{ATTRIBUTE}`"
 
-#: ../../configuration.rst:417
+#: ../../configuration.rst:394
 msgid ""
 ":envvar:`defaults.ROLE.anonymize_values.ATTRIBUTE "
 "<student.anonymize_values>`"
@@ -725,12 +675,12 @@ msgstr ""
 ":envvar:`defaults.ROLE.anonymize_values.ATTRIBUTE "
 "<student.anonymize_values>`"
 
-#: ../../configuration.rst:419
+#: ../../configuration.rst:396
 #, python-brace-format
 msgid ":samp:`asm/attributes/{ROLE}/person_id/mapping`"
 msgstr ":samp:`asm/attributes/{ROLE}/person_id/mapping`"
 
-#: ../../configuration.rst:420
+#: ../../configuration.rst:397
 msgid ""
 ":envvar:`defaults.ROLE.person_id_attribute "
 "<student.person_id_attribute>`, without the leading ``%``"
@@ -738,11 +688,11 @@ msgstr ""
 ":envvar:`defaults.ROLE.person_id_attribute "
 "<student.person_id_attribute>`, ohne das führende ``%``"
 
-#: ../../configuration.rst:423
+#: ../../configuration.rst:400
 msgid "``asm/attributes/student/password_policy``"
 msgstr "``asm/attributes/student/password_policy``"
 
-#: ../../configuration.rst:424
+#: ../../configuration.rst:401
 msgid ""
 ":envvar:`defaults.student.password_policy <student.password_policy>`, "
 "``null`` for the former ``-``"
@@ -750,11 +700,11 @@ msgstr ""
 ":envvar:`defaults.student.password_policy <student.password_policy>`, "
 "``null`` für das frühere ``-``"
 
-#: ../../configuration.rst:427
+#: ../../configuration.rst:404
 msgid "``asm/attributes/student/grade_level``"
 msgstr "``asm/attributes/student/grade_level``"
 
-#: ../../configuration.rst:428
+#: ../../configuration.rst:405
 msgid ""
 ":envvar:`defaults.student.grade_level_attribute "
 "<student.grade_level_attribute>`"
@@ -762,27 +712,27 @@ msgstr ""
 ":envvar:`defaults.student.grade_level_attribute "
 "<student.grade_level_attribute>`"
 
-#: ../../configuration.rst:430
+#: ../../configuration.rst:407
 msgid "``asm/attributes/course-name-pattern``"
 msgstr "``asm/attributes/course-name-pattern``"
 
-#: ../../configuration.rst:431
+#: ../../configuration.rst:408
 msgid ":envvar:`defaults.course_name_pattern <course_name_pattern>`"
 msgstr ":envvar:`defaults.course_name_pattern <course_name_pattern>`"
 
-#: ../../configuration.rst:433
+#: ../../configuration.rst:410
 msgid "``asm/attributes/classes/class_number_empty``"
 msgstr "``asm/attributes/classes/class_number_empty``"
 
-#: ../../configuration.rst:434
+#: ../../configuration.rst:411
 msgid ":envvar:`defaults.class_number_empty <class_number_empty>`"
 msgstr ":envvar:`defaults.class_number_empty <class_number_empty>`"
 
-#: ../../configuration.rst:436
+#: ../../configuration.rst:413
 msgid "``asm/ldap_filter/students``, ``asm/ldap_filter/staff``"
 msgstr "``asm/ldap_filter/students``, ``asm/ldap_filter/staff``"
 
-#: ../../configuration.rst:437
+#: ../../configuration.rst:414
 msgid ""
 ":envvar:`defaults.student.ldap_filter <student.ldap_filter>`, "
 ":envvar:`defaults.staff.ldap_filter <staff.ldap_filter>`"
@@ -790,7 +740,7 @@ msgstr ""
 ":envvar:`defaults.student.ldap_filter <student.ldap_filter>`, "
 ":envvar:`defaults.staff.ldap_filter <staff.ldap_filter>`"
 
-#: ../../configuration.rst:439
+#: ../../configuration.rst:416
 #, python-brace-format
 msgid ""
 ":samp:`asm/ldap_filter/students/{SCHOOL}`, "
@@ -799,7 +749,7 @@ msgstr ""
 ":samp:`asm/ldap_filter/students/{SCHOOL}`, "
 ":samp:`asm/ldap_filter/staff/{SCHOOL}`"
 
-#: ../../configuration.rst:441
+#: ../../configuration.rst:418
 msgid ""
 ":envvar:`schools.SCHOOL.student.ldap_filter <student.ldap_filter>`, "
 ":envvar:`schools.SCHOOL.staff.ldap_filter <staff.ldap_filter>`"
@@ -807,16 +757,16 @@ msgstr ""
 ":envvar:`schools.SCHOOL.student.ldap_filter <student.ldap_filter>`, "
 ":envvar:`schools.SCHOOL.staff.ldap_filter <staff.ldap_filter>`"
 
-#: ../../configuration.rst:444
+#: ../../configuration.rst:421
 msgid "Replace the placeholders as follows:"
 msgstr "Ersetzen Sie die Platzhalter wie folgt:"
 
-#: ../../configuration.rst:446
+#: ../../configuration.rst:423
 #, python-brace-format
 msgid "Replace :samp:`{ROLE}` with ``staff`` or ``student``."
 msgstr "Ersetzen Sie :samp:`{ROLE}` durch ``staff`` oder ``student``."
 
-#: ../../configuration.rst:448
+#: ../../configuration.rst:425
 #, python-brace-format
 msgid ""
 "Replace :samp:`{ATTRIBUTE}` with an attribute from :ref:`configuration-"
@@ -825,12 +775,12 @@ msgstr ""
 "Ersetzen Sie :samp:`{ATTRIBUTE}` durch ein Attribut aus :ref"
 ":`configuration-anonymization`."
 
-#: ../../configuration.rst:450
+#: ../../configuration.rst:427
 #, python-brace-format
 msgid "Replace :samp:`{SCHOOL}` with the school abbreviation."
 msgstr "Ersetzen Sie :samp:`{SCHOOL}` durch das Schulkürzel."
 
-#: ../../configuration.rst:452
+#: ../../configuration.rst:429
 msgid ""
 "The update drops an LDAP filter for a school that wasn't on the former "
 "school list, because the connector didn't synchronize that school. It "
@@ -844,7 +794,7 @@ msgstr ""
 "existieren, sowohl aus der bisherigen Schulliste als auch aus den LDAP-"
 "Filtern, und gibt für jede einen Hinweis aus."
 
-#: ../../configuration.rst:459
+#: ../../configuration.rst:436
 #, python-brace-format
 msgid ""
 "Without ``asm/username``, the update has no account to assign schools to."
@@ -861,7 +811,7 @@ msgstr ""
 "aus. Übertragen Sie ihre Werte in die Einstellungsdatei, wenn Sie das "
 "Konto hinzufügen."
 
-#: ../../configuration.rst:468
+#: ../../configuration.rst:445
 msgid ""
 "If the :file:`/etc/asm-connections.json` file already exists, the update "
 "leaves it and the UCR variables unchanged."
@@ -869,11 +819,11 @@ msgstr ""
 "Wenn :file:`/etc/asm-connections.json` bereits existiert, lässt das "
 "Update die Datei und die UCR-Variablen unverändert."
 
-#: ../../configuration.rst:474
+#: ../../configuration.rst:451
 msgid "App settings"
 msgstr "App-Einstellungen"
 
-#: ../../configuration.rst:476
+#: ../../configuration.rst:453
 msgid ""
 "To open the app settings, select the app in the App Center and click "
 ":guilabel:`App settings`. The app settings apply to every account alike."
@@ -882,7 +832,7 @@ msgstr ""
 "und klicken Sie auf :guilabel:`App-Einstellungen`. Die App-Einstellungen "
 "gelten für alle Konten gleichermaßen."
 
-#: ../../configuration.rst:480
+#: ../../configuration.rst:457
 msgid ""
 "The following app settings are available for the *Apple School Manager "
 "Connector* app."
@@ -890,18 +840,18 @@ msgstr ""
 "Die folgenden App-Einstellungen stehen für den *Apple School Manager "
 "Connector* zur Verfügung."
 
-#: ../../configuration.rst:484
+#: ../../configuration.rst:461
 msgid "Run the synchronization once a day. See :ref:`configuration-schedule`."
 msgstr ""
 "Führt die Synchronisation einmal am Tag aus. Siehe :ref:`configuration-"
 "schedule`."
 
-#: ../../configuration.rst:487 ../../configuration.rst:500
-#: ../../configuration.rst:507
+#: ../../configuration.rst:464 ../../configuration.rst:477
+#: ../../configuration.rst:484
 msgid "``False``"
 msgstr "``False``"
 
-#: ../../configuration.rst:491
+#: ../../configuration.rst:468
 msgid ""
 "The hour of the day at which the daily synchronization runs. Valid values"
 " are ``0`` to ``23``."
@@ -909,18 +859,18 @@ msgstr ""
 "Die Stunde des Tages, zu der die tägliche Synchronisation läuft. Gültige "
 "Werte sind ``0`` bis ``23``."
 
-#: ../../configuration.rst:494 ../../configuration.rst:514
-#: ../../configuration.rst:521
+#: ../../configuration.rst:471 ../../configuration.rst:491
+#: ../../configuration.rst:498
 msgid "Unset"
 msgstr "Nicht gesetzt"
 
-#: ../../configuration.rst:498
+#: ../../configuration.rst:475
 msgid "Run the synchronization immediately after you save the app settings."
 msgstr ""
 "Führt die Synchronisation sofort aus, nachdem Sie die App-Einstellungen "
 "gespeichert haben."
 
-#: ../../configuration.rst:504
+#: ../../configuration.rst:481
 msgid ""
 "Keep the uploaded ZIP archive in :file:`/var/lib/asm/` instead of "
 "deleting it after the upload."
@@ -928,7 +878,7 @@ msgstr ""
 "Behält das hochgeladene ZIP-Archiv in :file:`/var/lib/asm/`, statt es "
 "nach dem Upload zu löschen."
 
-#: ../../configuration.rst:511
+#: ../../configuration.rst:488
 msgid ""
 "Read-only status field. Shows when the connector last uploaded an archive"
 " to any account."
@@ -936,7 +886,7 @@ msgstr ""
 "Schreibgeschütztes Statusfeld. Zeigt an, wann der Connector zuletzt ein "
 "Archiv in eines der Konten hochgeladen hat."
 
-#: ../../configuration.rst:518
+#: ../../configuration.rst:495
 #, python-brace-format
 msgid ""
 "Shows when the connector last uploaded an archive to the account "
@@ -945,11 +895,11 @@ msgstr ""
 "Zeigt an, wann der Connector zuletzt ein Archiv in das Konto "
 ":samp:`{ACCOUNT}` hochgeladen hat. Nicht Teil der App-Einstellungen."
 
-#: ../../configuration.rst:526
+#: ../../configuration.rst:503
 msgid "Schedule the synchronization"
 msgstr "Synchronisation zeitlich planen"
 
-#: ../../configuration.rst:528
+#: ../../configuration.rst:505
 msgid ""
 "The connector doesn't run on its own. Either you run it manually, as "
 "described in :ref:`synchronization-run`, or you let a cron job run it "
@@ -959,11 +909,11 @@ msgstr ""
 "wie in :ref:`synchronization-run` beschrieben, oder Sie lassen ihn von "
 "einem Cron-Job einmal am Tag ausführen."
 
-#: ../../configuration.rst:533
+#: ../../configuration.rst:510
 msgid "To enable the daily run:"
 msgstr "Um die tägliche Ausführung zu aktivieren:"
 
-#: ../../configuration.rst:535
+#: ../../configuration.rst:512
 msgid ""
 "In the :term:`Management UI`, navigate to the app through "
 ":menuselection:`Software --> App Center --> Apple School Manager "
@@ -972,11 +922,11 @@ msgstr ""
 "Navigieren Sie in der :term:`Management UI` über :menuselection:`Software"
 " --> App Center --> Apple School Manager Connector` zur App."
 
-#: ../../configuration.rst:538
+#: ../../configuration.rst:515
 msgid "Open the app settings."
 msgstr "Öffnen Sie die App-Einstellungen."
 
-#: ../../configuration.rst:540
+#: ../../configuration.rst:517
 msgid ""
 "To schedule the synchronization, activate the :guilabel:`asm/sync_daily` "
 "checkbox."
@@ -984,7 +934,7 @@ msgstr ""
 "Um die Synchronisation zeitlich zu planen, aktivieren Sie das "
 "Kontrollkästchen :guilabel:`asm/sync_daily`."
 
-#: ../../configuration.rst:543
+#: ../../configuration.rst:520
 msgid ""
 "To configure the run hour, select an hour from ``0`` to ``23`` in the "
 ":guilabel:`asm/sync_daily/hour` drop-down."
@@ -992,11 +942,11 @@ msgstr ""
 "Um die Stunde der Ausführung zu konfigurieren, wählen Sie im Auswahlfeld "
 ":guilabel:`asm/sync_daily/hour` eine Stunde von ``0`` bis ``23`` aus."
 
-#: ../../configuration.rst:546
+#: ../../configuration.rst:523
 msgid "Click :guilabel:`Apply changes`."
 msgstr "Klicken Sie auf :guilabel:`Änderungen anwenden`."
 
-#: ../../configuration.rst:548
+#: ../../configuration.rst:525
 msgid ""
 "The connector writes the cron job to the :file:`/etc/cron.d/asm-upload` "
 "file. The job runs at minute 0 of the selected hour. If you enable the "
@@ -1009,11 +959,11 @@ msgstr ""
 "Connector statt eines Jobs einen Kommentar in die Datei für Cron, und es "
 "findet keine Synchronisation statt."
 
-#: ../../configuration.rst:557
+#: ../../configuration.rst:534
 msgid "Settings in detail"
 msgstr "Einstellungen im Detail"
 
-#: ../../configuration.rst:559
+#: ../../configuration.rst:536
 #, python-brace-format
 msgid ""
 "The following sections describe the optional keys of the settings file. "
@@ -1025,24 +975,23 @@ msgstr ""
 "beginnen, gehören in ein Objekt dieses Namens, wie in ``\"student\": "
 "{\"anonymize\": false}``."
 
-#: ../../configuration.rst:567
+#: ../../configuration.rst:544
 msgid "Email addresses"
-msgstr "E-Mail-Adressen"
+msgstr "E-Mailadressen"
 
-#: ../../configuration.rst:569
+#: ../../configuration.rst:546
 msgid ""
 ":term:`Apple School Manager` uses the email address of a user as the "
 "*Apple Account*. The connector exports the primary email address of each "
 "user in |UAS|. *Apple School Manager* doesn't import users without an "
 "email address, because it can't create an *Apple Account* for them."
 msgstr ""
-":term:`Apple School Manager` verwendet die E-Mail-Adresse eines Benutzers"
-" als *Apple Account*. Der Connector exportiert die primäre E-Mail-Adresse"
-" jedes Benutzers in |UAS|. *Apple School Manager* importiert keine "
-"Benutzer ohne E-Mail-Adresse, da es für sie keinen *Apple Account* "
-"erstellen kann."
+":term:`Apple School Manager` verwendet die E-Mailadresse eines Benutzers "
+"als *Apple Account*. Der Connector exportiert die primäre E-Mailadresse "
+"jedes Benutzers in |UAS|. *Apple School Manager* importiert keine Benutzer "
+"ohne E-Mailadresse, da es für sie keinen *Apple Account* erstellen kann."
 
-#: ../../configuration.rst:576
+#: ../../configuration.rst:553
 msgid ""
 "Per account. Inserts the value as a subdomain in front of the domain of "
 "every email address. With the value ``apple``, the connector exports the "
@@ -1052,55 +1001,55 @@ msgstr ""
 "Adresse ein. Mit dem Wert ``apple`` exportiert der Connector die Adresse "
 "``jane@example.com`` als ``jane@apple.example.com``."
 
-#: ../../configuration.rst:581
+#: ../../configuration.rst:558
 msgid "empty."
 msgstr "leer."
 
-#: ../../configuration.rst:586
+#: ../../configuration.rst:563
 msgid "Anonymization"
 msgstr "Anonymisierung"
 
-#: ../../configuration.rst:588
+#: ../../configuration.rst:565
 msgid ""
 "You can anonymize users when you don't want to transfer their names and "
 "email addresses. Anonymization replaces each listed attribute value with "
 "its configured replacement value:"
 msgstr ""
-"Sie können Benutzer anonymisieren, wenn Sie ihre Namen und E-Mail-"
-"Adressen nicht übertragen möchten. Die Anonymisierung ersetzt jeden "
-"aufgeführten Attributwert durch den konfigurierten Ersatzwert:"
+"Sie können Benutzer anonymisieren, wenn Sie ihre Namen und E-Mailadressen"
+" nicht übertragen möchten. Die Anonymisierung ersetzt jeden aufgeführten "
+"Attributwert durch den konfigurierten Ersatzwert:"
 
-#: ../../configuration.rst:594 ../../configuration.rst:655
+#: ../../configuration.rst:571 ../../configuration.rst:632
 msgid "``first_name``"
 msgstr "``first_name``"
 
-#: ../../configuration.rst:595 ../../configuration.rst:659
+#: ../../configuration.rst:572 ../../configuration.rst:636
 msgid "``middle_name``"
 msgstr "``middle_name``"
 
-#: ../../configuration.rst:596 ../../configuration.rst:663
+#: ../../configuration.rst:573 ../../configuration.rst:640
 msgid "``last_name``"
 msgstr "``last_name``"
 
-#: ../../configuration.rst:597 ../../configuration.rst:667
+#: ../../configuration.rst:574 ../../configuration.rst:644
 msgid "``email_address``"
 msgstr "``email_address``"
 
-#: ../../configuration.rst:598 ../../configuration.rst:671
+#: ../../configuration.rst:575 ../../configuration.rst:648
 msgid "``sis_username``"
 msgstr "``sis_username``"
 
-#: ../../configuration.rst:602
+#: ../../configuration.rst:579
 msgid ""
 "An anonymized user has no email address, unless you configure a "
 "replacement value for it. Without an email address, *Apple School "
 "Manager* can't create an *Apple Account* for the user."
 msgstr ""
-"Ein anonymisierter Benutzer hat keine E-Mail-Adresse, sofern Sie dafür "
-"keinen Ersatzwert konfigurieren. Ohne E-Mail-Adresse kann *Apple School "
+"Ein anonymisierter Benutzer hat keine E-Mailadresse, sofern Sie dafür "
+"keinen Ersatzwert konfigurieren. Ohne E-Mailadresse kann *Apple School "
 "Manager* für den Benutzer keinen *Apple Account* erstellen."
 
-#: ../../configuration.rst:607
+#: ../../configuration.rst:584
 msgid ""
 "Anonymization and the :ref:`identity-provider` setup exclude each other. "
 "If you use Keycloak as an identity provider for *Apple School Manager*, "
@@ -1111,19 +1060,19 @@ msgstr ""
 "für *Apple School Manager* verwenden, deaktivieren Sie die "
 "Anonymisierung."
 
-#: ../../configuration.rst:613
+#: ../../configuration.rst:590
 msgid "Per account. Enables anonymization for students."
 msgstr "Pro Konto. Aktiviert die Anonymisierung für Schüler."
 
-#: ../../configuration.rst:616 ../../configuration.rst:623
+#: ../../configuration.rst:593 ../../configuration.rst:600
 msgid "``true``."
 msgstr "``true``."
 
-#: ../../configuration.rst:620
+#: ../../configuration.rst:597
 msgid "Per account. Enables anonymization for teachers."
 msgstr "Pro Konto. Aktiviert die Anonymisierung für Lehrer."
 
-#: ../../configuration.rst:627
+#: ../../configuration.rst:604
 msgid ""
 "Per account. Replacement values for the anonymized attributes. A value "
 "that starts with ``%`` names an LDAP attribute, and the connector exports"
@@ -1138,11 +1087,11 @@ msgstr ""
 "die Spalte leer. Sie müssen nur die Attribute aufführen, deren "
 "Voreinstellung Sie ändern möchten."
 
-#: ../../configuration.rst:638
+#: ../../configuration.rst:615
 msgid "See :envvar:`student.anonymize_values`"
 msgstr "Siehe :envvar:`student.anonymize_values`"
 
-#: ../../configuration.rst:640
+#: ../../configuration.rst:617
 msgid ""
 ":numref:`configuration-anonymization-table` lists the keys in "
 "``anonymize_values``, their default values, and their required status. "
@@ -1154,41 +1103,41 @@ msgstr ""
 "Status auf. :numref:`configuration-anonymization-example-listing` zeigt "
 "ein Beispiel für einen Eintrag in der Einstellungsdatei."
 
-#: ../../configuration.rst:647
+#: ../../configuration.rst:624
 msgid "Replacement values for anonymized attributes"
 msgstr "Ersatzwerte für anonymisierte Attribute"
 
-#: ../../configuration.rst:651
+#: ../../configuration.rst:628
 msgid "Key in ``anonymize_values``"
 msgstr "Schlüssel in ``anonymize_values``"
 
-#: ../../configuration.rst:656 ../../configuration.rst:672
+#: ../../configuration.rst:633 ../../configuration.rst:649
 #, python-format
 msgid "``%uid``"
 msgstr "``%uid``"
 
-#: ../../configuration.rst:660 ../../configuration.rst:668
+#: ../../configuration.rst:637 ../../configuration.rst:645
 msgid "``null``"
 msgstr "``null``"
 
-#: ../../configuration.rst:661 ../../configuration.rst:669
-#: ../../configuration.rst:673
+#: ../../configuration.rst:638 ../../configuration.rst:646
+#: ../../configuration.rst:650
 msgid "No"
 msgstr "Nein"
 
-#: ../../configuration.rst:664
+#: ../../configuration.rst:641
 msgid "``-``"
 msgstr "``-``"
 
-#: ../../configuration.rst:675
+#: ../../configuration.rst:652
 msgid "Anonymize students with a fixed last name"
 msgstr "Schüler mit einem festen Nachnamen anonymisieren"
 
-#: ../../configuration.rst:687
+#: ../../configuration.rst:664
 msgid "Identification of users"
 msgstr "Identifikation von Benutzern"
 
-#: ../../configuration.rst:689
+#: ../../configuration.rst:666
 msgid ""
 "*Apple School Manager* identifies a user by the ``person_id`` column. The"
 " connector fills it with an LDAP attribute of the user that doesn't "
@@ -1198,19 +1147,19 @@ msgstr ""
 "``person_id``. Der Connector füllt sie mit einem LDAP-Attribut des "
 "Benutzers, das sich nicht ändert, wenn Sie den Benutzer umbenennen."
 
-#: ../../configuration.rst:695
+#: ../../configuration.rst:672
 msgid "Per account. LDAP attribute that identifies a student or a teacher."
 msgstr "Pro Konto. LDAP-Attribut, das einen Schüler oder Lehrer identifiziert."
 
-#: ../../configuration.rst:698
+#: ../../configuration.rst:675
 msgid "``entryUUID``."
 msgstr "``entryUUID``."
 
-#: ../../configuration.rst:702
+#: ../../configuration.rst:679
 msgid "See :envvar:`student.person_id_attribute`."
 msgstr "Siehe :envvar:`student.person_id_attribute`."
 
-#: ../../configuration.rst:706
+#: ../../configuration.rst:683
 msgid ""
 "Don't change these keys after the connector has synchronized user "
 "accounts. *Apple School Manager* treats a user with a new ``person_id`` "
@@ -1221,11 +1170,11 @@ msgstr ""
 "einer neuen ``person_id`` als anderen Benutzer und verliert die Zuordnung"
 " zum bestehenden Konto."
 
-#: ../../configuration.rst:714
+#: ../../configuration.rst:691
 msgid "Password policy for students"
 msgstr "Passwortrichtlinie für Schüler"
 
-#: ../../configuration.rst:716
+#: ../../configuration.rst:693
 msgid ""
 "*Apple School Manager* creates the password for a new student itself. The"
 " password policy determines how long that password is."
@@ -1233,11 +1182,11 @@ msgstr ""
 "*Apple School Manager* erstellt das Passwort für einen neuen Schüler "
 "selbst. Die Passwortrichtlinie legt fest, wie lang dieses Passwort ist."
 
-#: ../../configuration.rst:719
+#: ../../configuration.rst:696
 msgid "*Apple School Manager* doesn't support a password policy for teachers."
 msgstr "*Apple School Manager* unterstützt keine Passwortrichtlinie für Lehrer."
 
-#: ../../configuration.rst:723
+#: ../../configuration.rst:700
 msgid ""
 "Per account. Length of the password that Apple creates for a new student."
 " Valid values are ``4``, ``6``, ``8``, and ``null``. ``null`` means that "
@@ -1248,15 +1197,15 @@ msgstr ""
 "bedeutet, dass *Apple School Manager* die Voreinstellung der Schule "
 "verwendet."
 
-#: ../../configuration.rst:728
+#: ../../configuration.rst:705
 msgid "``4``"
 msgstr "``4``"
 
-#: ../../configuration.rst:733
+#: ../../configuration.rst:710
 msgid "Grade level of students"
 msgstr "Jahrgangsstufe von Schülern"
 
-#: ../../configuration.rst:737
+#: ../../configuration.rst:714
 msgid ""
 "Per account. LDAP attribute that holds the grade level of a student. The "
 "connector exports its value in the ``grade_level`` column."
@@ -1264,15 +1213,15 @@ msgstr ""
 "Pro Konto. LDAP-Attribut, das die Jahrgangsstufe eines Schülers enthält. "
 "Der Connector exportiert seinen Wert in der Spalte ``grade_level``."
 
-#: ../../configuration.rst:741
+#: ../../configuration.rst:718
 msgid "``null``, which leaves the column empty."
 msgstr "``null``, wodurch die Spalte leer bleibt."
 
-#: ../../configuration.rst:746
+#: ../../configuration.rst:723
 msgid "Names of courses and classes"
 msgstr "Namen von Kursen und Klassen"
 
-#: ../../configuration.rst:748
+#: ../../configuration.rst:725
 msgid ""
 "|UAS| prefixes each class name with the school abbreviation, for example "
 "``gym123-1a``. The connector derives the course name from the class name."
@@ -1281,7 +1230,7 @@ msgstr ""
 "``gym123-1a``. Der Connector leitet den Kursnamen aus dem Klassennamen "
 "ab."
 
-#: ../../configuration.rst:754
+#: ../../configuration.rst:731
 #, python-brace-format
 msgid ""
 "Per school. Pattern for the course name. The connector replaces ``{ou}`` "
@@ -1292,7 +1241,7 @@ msgstr ""
 "durch das Schulkürzel und ``{name}`` durch den Klassennamen ohne "
 "Schulpräfix."
 
-#: ../../configuration.rst:763
+#: ../../configuration.rst:740
 msgid ""
 "Per school. Leaves the ``class_number`` column empty. *Apple School "
 "Manager* builds the class name from the course name and the class number."
@@ -1303,580 +1252,11 @@ msgstr ""
 " Wenn beide Werte identisch sind, wiederholt der Klassenname den "
 "Kursnamen."
 
-#: ../../configuration.rst:775
-msgid "Use existing locations in Apple School Manager"
-msgstr "Existierende Standorte in Apple School Manager verwenden"
-
-#: ../../configuration.rst:779
-msgid ""
-"The connector assigns each school to a location in *Apple School "
-"Manager*. By default, it creates one location for each school, with the "
-"school abbreviation as ``location_id`` and the display name of the school"
-" as ``location_name``."
-msgstr ""
-"Der Connector ordnet jede Schule einem Standort in *Apple School Manager*"
-" zu. Standardmäßig legt er für jede Schule einen Standort an, mit dem "
-"Schulkürzel als ``location_id`` und dem Anzeigenamen der Schule als "
-"``location_name``."
-
-#: ../../configuration.rst:785
-msgid ""
-"If your *Apple School Manager* account already has locations, for example"
-" from another application such as *Jamf*, you can assign each school to "
-"the ID and the name of its existing location. The connector then uses "
-"these values in all files that it uploads: the locations, and the "
-"``location_id`` columns of the students, staff, classes, and courses."
-msgstr ""
-"Wenn Ihr Konto in *Apple School Manager* bereits Standorte enthält, zum "
-"Beispiel aus einer anderen Anwendung wie *Jamf*, können Sie jeder Schule "
-"die ID und den Namen ihres existierenden Standorts zuordnen. Der "
-"Connector verwendet diese Werte dann in allen Dateien, die er hochlädt: "
-"in den Standorten und in den Spalten ``location_id`` der Schüler, "
-"Mitarbeiter, Klassen und Kurse."
-
-#: ../../configuration.rst:794
-msgid ""
-"You can only use locations that an SFTP upload created, for example the "
-"upload of another application. *Apple School Manager* stores two IDs for "
-"each location: an internal ID and the ID from the SFTP upload. The "
-"connector uses the ID from the SFTP upload. A location that you created "
-"manually in *Apple School Manager* only has the internal ID, which the "
-"*Apple School Manager* user interface doesn't show."
-msgstr ""
-"Sie können nur Standorte verwenden, die per SFTP-Upload angelegt wurden, "
-"zum Beispiel durch eine andere Anwendung. *Apple School Manager* "
-"speichert für jeden Standort zwei IDs: eine interne ID und die ID aus dem"
-" SFTP-Upload. Der Connector verwendet die ID aus dem SFTP-Upload. Ein "
-"Standort, den Sie manuell in *Apple School Manager* angelegt haben, hat "
-"nur die interne ID, und diese zeigt die Benutzeroberfläche von *Apple "
-"School Manager* nicht an."
-
-#: ../../configuration.rst:805
-msgid ""
-"Per school. The ID of the location of the school in *Apple School "
-"Manager*. The ID must not be empty or contain spaces."
-msgstr ""
-"Pro Schule. Die ID des Standorts der Schule in *Apple School Manager*. "
-"Die ID darf weder leer sein noch Leerzeichen enthalten."
-
-#: ../../configuration.rst:809
-msgid "the school abbreviation"
-msgstr "das Schulkürzel"
-
-#: ../../configuration.rst:813
-msgid ""
-"Per school. The name of the location of the school in *Apple School "
-"Manager*. The name must not be empty or contain only spaces."
-msgstr ""
-"Pro Schule. Der Name des Standorts der Schule in *Apple School Manager*. "
-"Der Name darf weder leer sein noch nur aus Leerzeichen bestehen."
-
-#: ../../configuration.rst:817
-msgid ""
-"The connector uploads the name with every synchronization, so it replaces"
-" the name of an existing location in *Apple School Manager*. To keep the "
-"existing name, set :envvar:`location_name` to it."
-msgstr ""
-"Der Connector lädt den Namen bei jeder Synchronisation hoch und ersetzt "
-"so den Namen eines existierenden Standorts in *Apple School Manager*. Um "
-"den existierenden Namen zu behalten, setzen Sie :envvar:`location_name` "
-"auf diesen Namen."
-
-#: ../../configuration.rst:822
-msgid ""
-"the display name of the school, or the school abbreviation if the school "
-"has no display name"
-msgstr ""
-"der Anzeigename der Schule oder das Schulkürzel, wenn die Schule keinen "
-"Anzeigenamen hat"
-
-#: ../../configuration.rst:825
-msgid ""
-"You can set either key alone. The connector then uses the default for the"
-" other one. You can't set the keys in :envvar:`defaults` or in the entry "
-"``*``, because every school that they cover would get the same location."
-msgstr ""
-"Sie können jeden der beiden Schlüssel allein setzen. Der Connector "
-"verwendet dann für den anderen die Voreinstellung. Sie können die "
-"Schlüssel nicht in :envvar:`defaults` oder im Eintrag ``*`` setzen, da "
-"sonst alle Schulen, die sie abdecken, denselben Standort erhielten."
-
-#: ../../configuration.rst:830
-msgid ""
-"The example in :numref:`configuration-locations-example-listing` assigns "
-"``gym123`` to the existing location with the ID ``4711``."
-msgstr ""
-"Das Beispiel in :numref:`configuration-locations-example-listing` ordnet "
-"``gym123`` dem existierenden Standort mit der ID ``4711`` zu."
-
-#: ../../configuration.rst:833
-msgid "Assign a school to an existing location"
-msgstr "Eine Schule einem existierenden Standort zuordnen"
-
-#: ../../configuration.rst:843
-msgid ""
-"To assign a school that the entry ``*`` covers, add an entry with the "
-"abbreviation of the school and the same :envvar:`account`. The school "
-"then no longer uses the keys of the entry ``*``, only those of its own "
-"entry and of :envvar:`defaults`. Copy the keys of the entry ``*`` that "
-"should still apply to the school."
-msgstr ""
-"Um eine Schule zuzuordnen, die der Eintrag ``*`` abdeckt, fügen Sie einen"
-" Eintrag mit dem Kürzel der Schule und demselben :envvar:`account` hinzu."
-" Die Schule verwendet dann nicht mehr die Schlüssel des Eintrags ``*``, "
-"sondern nur die ihres eigenen Eintrags und die aus :envvar:`defaults`. "
-"Übernehmen Sie aus dem Eintrag ``*`` alle Schlüssel, die weiterhin für "
-"die Schule gelten sollen."
-
-#: ../../configuration.rst:850
-msgid ""
-"In :numref:`configuration-locations-catch-all-listing`, the entry ``*`` "
-"sends all schools to the account ``south`` and sets a course name "
-"pattern. The entry ``gs456`` assigns the school ``gs456`` to the existing"
-" location with the ID ``4712``. Because ``gs456`` no longer uses the "
-"entry ``*``, the entry repeats :envvar:`account` and "
-":envvar:`course_name_pattern`."
-msgstr ""
-"In :numref:`configuration-locations-catch-all-listing` weist der Eintrag "
-"``*`` alle Schulen dem Konto ``south`` zu und setzt ein Muster für "
-"Kursnamen. Der Eintrag ``gs456`` ordnet die Schule ``gs456`` dem "
-"existierenden Standort mit der ID ``4712`` zu. Da ``gs456`` den Eintrag "
-"``*`` nicht mehr verwendet, wiederholt der Eintrag :envvar:`account` und "
-":envvar:`course_name_pattern`."
-
-#: ../../configuration.rst:858
-msgid "Assign a school that the entry ``*`` covers to an existing location"
-msgstr ""
-"Eine Schule, die der Eintrag ``*`` abdeckt, einem existierenden Standort "
-"zuordnen"
-
-#: ../../configuration.rst:876
-msgid ""
-"Test the location mapping with a small test dataset first, for example "
-"one school with a few users. Check in *Apple School Manager* that the "
-"users, classes, and courses appear in the expected locations before you "
-"add the other schools. If another source already uploads to the account, "
-"then a small upload deactivates the users of that source that it doesn't "
-"contain. For more information, see :ref:`configuration-locations-"
-"existing-users`."
-msgstr ""
-"Probieren Sie die Standortzuordnung zunächst mit wenigen Daten aus, etwa "
-"mit einer einzelnen Schule und einigen Benutzern. Kontrollieren Sie in "
-"*Apple School Manager*, ob Benutzer, Klassen und Kurse dem richtigen "
-"Standort zugeordnet sind, und nehmen Sie erst danach die übrigen Schulen "
-"hinzu. Lädt bereits eine andere Quelle in das Konto hoch, deaktiviert "
-"auch ein kleiner Test-Upload alle Benutzer dieser Quelle, die nicht darin"
-" enthalten sind. Weitere Informationen finden Sie in :ref:`configuration-"
-"locations-existing-users`."
-
-#: ../../configuration.rst:877
-msgid "Several schools in one location"
-msgstr "Mehrere Schulen an einem Standort"
-
-#: ../../configuration.rst:879
-msgid ""
-"To upload several schools to one location, set the same "
-":envvar:`location_id` for each of them. The connector writes the location"
-" once, and the users, classes, and courses of all these schools refer to "
-"it. A user who belongs to several of these schools gets the location only"
-" once. The connector logs which schools share the location."
-msgstr ""
-"Um mehrere Schulen einem gemeinsamen Standort zuzuordnen, setzen Sie für "
-"jede von ihnen dieselbe :envvar:`location_id`. Der Connector legt den "
-"Standort nur einmal an, und Benutzer, Klassen und Kurse aller dieser "
-"Schulen verweisen auf ihn. Ein Benutzer, der zu mehreren dieser Schulen "
-"gehört, erhält den Standort nur einmal. Der Connector protokolliert, "
-"welche Schulen sich den Standort teilen."
-
-#: ../../configuration.rst:886
-msgid ""
-"The name of the shared location is the :envvar:`location_name` that one "
-"or more of the schools set. If the schools set different names, the "
-"connector stops with an error. If none of the schools sets a name, the "
-"connector uses the default name of the school whose abbreviation comes "
-"first in alphabetical order. If you add a school to a shared location "
-"later, the default name can change. Set :envvar:`location_name` for one "
-"of the schools to keep the name stable."
-msgstr ""
-"Der Name des gemeinsamen Standorts ist der :envvar:`location_name`, den "
-"eine oder mehrere der Schulen setzen. Setzen die Schulen unterschiedliche"
-" Namen, bricht der Connector mit einem Fehler ab. Setzt keine der Schulen"
-" einen Namen, verwendet der Connector den voreingestellten Namen der "
-"Schule, deren Kürzel alphabetisch an erster Stelle steht. Wenn Sie später"
-" eine Schule zu einem gemeinsamen Standort hinzufügen, kann sich der "
-"voreingestellte Name ändern. Setzen Sie :envvar:`location_name` für eine "
-"der Schulen, damit der Name gleich bleibt."
-
-#: ../../configuration.rst:897
-msgid ""
-"Classes and courses keep the school abbreviation in their ID, so classes "
-"with the same name from different schools stay separate."
-msgstr ""
-"Klassen und Kurse behalten das Schulkürzel in ihrer ID, sodass "
-"gleichnamige Klassen verschiedener Schulen getrennt bleiben."
-
-#: ../../configuration.rst:900
-msgid ""
-"The comparison only applies within one account. Schools of different "
-"accounts can use the same :envvar:`location_id` without sharing a "
-"location."
-msgstr ""
-"Der Vergleich gilt nur innerhalb eines Kontos. Schulen verschiedener "
-"Konten können dieselbe :envvar:`location_id` verwenden, ohne sich einen "
-"Standort zu teilen."
-
-#: ../../configuration.rst:904
-msgid ""
-"If a :envvar:`location_id` equals the abbreviation of another school of "
-"the same account that has no :envvar:`location_id`, the connector stops "
-"with an error, because the two schools would share a location by "
-"accident. To share the location on purpose, set the :envvar:`location_id`"
-" for the other school as well."
-msgstr ""
-"Wenn eine :envvar:`location_id` dem Kürzel einer anderen Schule desselben"
-" Kontos ohne :envvar:`location_id` entspricht, bricht der Connector mit "
-"einem Fehler ab, weil sich die beiden Schulen sonst versehentlich einen "
-"Standort teilen würden. Um den Standort absichtlich zu teilen, setzen Sie"
-" die :envvar:`location_id` auch für die andere Schule."
-
-#: ../../configuration.rst:914
-msgid "Change the location of a school"
-msgstr "Den Standort einer Schule ändern"
-
-#: ../../configuration.rst:918
-msgid ""
-"The connector doesn't migrate anything if you change the "
-":envvar:`location_id` of a school after the connector uploaded the "
-"school."
-msgstr ""
-"Der Connector migriert nichts, wenn Sie die :envvar:`location_id` einer "
-"Schule ändern, nachdem der Connector die Schule hochgeladen hat."
-
-#: ../../configuration.rst:922
-msgid ""
-"The next upload refers to the new ID only. *Apple School Manager* treats "
-"it as a different location and assigns the users, classes, and courses of"
-" the school to it. The previous location remains in *Apple School "
-"Manager* until you remove it there."
-msgstr ""
-"Der nächste Upload verweist nur noch auf die neue ID. *Apple School "
-"Manager* behandelt sie als neuen, eigenständigen Standort und ordnet ihm "
-"die Benutzer, Klassen und Kurse der Schule zu. Der bisherige Standort "
-"bleibt in *Apple School Manager*, bis Sie ihn dort entfernen."
-
-#: ../../configuration.rst:931
-msgid "Existing users and classes"
-msgstr "Existierende Benutzer und Klassen"
-
-#: ../../configuration.rst:944
-msgid ""
-"If another SFTP upload source already created users and classes in *Apple"
-" School Manager*, the connector can use the existing users, but not the "
-"existing classes. No setting maps a |UAS| class to an existing class, so "
-"the connector creates its own classes next to the existing ones, and the "
-"classes appear twice in *Apple School Manager*. For more information, see"
-" :ref:`configuration-locations-existing-classes`."
-msgstr ""
-"Wenn eine andere SFTP-Upload-Quelle bereits Benutzer und Klassen in "
-"*Apple School Manager* angelegt hat, kann der Connector die existierenden"
-" Benutzer verwenden, aber nicht die existierenden Klassen. Da sich "
-"|UAS|-Klassen keiner existierenden Klasse zuordnen lassen, legt der "
-"Connector eigene Klassen an. Jede Klasse ist in *Apple School Manager* "
-"danach doppelt vorhanden. Weitere Informationen finden Sie in :ref"
-":`configuration-locations-existing-classes`."
-
-#: ../../configuration.rst:940
-msgid ""
-"Prepare the configuration before the first upload of the connector. User "
-"accounts that the first upload creates by mistake remain in *Apple School"
-" Manager*."
-msgstr ""
-"Bereiten Sie die Konfiguration vor dem ersten Upload des Connectors vor. "
-"Benutzerkonten, die der erste Upload versehentlich anlegt, bleiben in "
-"*Apple School Manager*."
-
-#: ../../configuration.rst:944
-msgid ""
-"The first upload deactivates every user of the other source that the "
-"connector doesn't send. Examples are staff without a teacher role and the"
-" users of schools that the settings file doesn't list. *Apple School "
-"Manager* deletes these users after 30 days. For more information, see "
-":ref:`synchronization-lifecycle`."
-msgstr ""
-"Der erste Upload deaktiviert jeden Benutzer der anderen Quelle, den der "
-"Connector nicht sendet. Das betrifft zum Beispiel Mitarbeiter ohne "
-"Lehrerrolle und die Benutzer von Schulen, die nicht in der "
-"Einstellungsdatei stehen. *Apple School Manager* löscht diese Benutzer "
-"nach 30 Tagen. Weitere Informationen finden Sie in :ref:`synchronization-"
-"lifecycle`."
-
-#: ../../configuration.rst:952
-msgid "Users"
-msgstr "Benutzer"
-
-#: ../../configuration.rst:954
-msgid ""
-"*Apple School Manager* identifies a user by the ``person_id`` column. For"
-" more information, see :ref:`configuration-person-id`. If the connector "
-"sends the ``person_id`` of an existing user, then *Apple School Manager* "
-"updates that user. Otherwise, *Apple School Manager* creates a new user, "
-"and the person appears twice."
-msgstr ""
-"*Apple School Manager* identifiziert einen Benutzer anhand der Spalte "
-"``person_id``. Weitere Informationen finden Sie in :ref:`configuration-"
-"person-id`. Wenn der Connector die ``person_id`` eines existierenden "
-"Benutzers sendet, aktualisiert *Apple School Manager* diesen Benutzer. "
-"Andernfalls legt *Apple School Manager* einen neuen Benutzer an, und die "
-"Person ist doppelt vorhanden."
-
-#: ../../configuration.rst:961
-msgid "To use the existing users, proceed as follows:"
-msgstr "Um die existierenden Benutzer zu verwenden, gehen Sie wie folgt vor:"
-
-#: ../../configuration.rst:964
-msgid ""
-"Store the ID that the other source uploaded as ``person_id`` in an LDAP "
-"attribute of each user, for example ``ucsschoolRecordUID`` if your |UAS| "
-"import uses the same IDs as the other source."
-msgstr ""
-"Speichern Sie die ID, die die andere Quelle als ``person_id`` hochgeladen"
-" hat, in einem LDAP-Attribut jedes Benutzers, zum Beispiel in "
-"``ucsschoolRecordUID``, wenn Ihr |UAS|-Import dieselben IDs wie die "
-"andere Quelle verwendet."
-
-#: ../../configuration.rst:969
-msgid ""
-"Set :envvar:`student.person_id_attribute` and "
-":envvar:`staff.person_id_attribute` to that attribute in the entry of the"
-" account that receives the schools. Set the keys in :envvar:`defaults` "
-"only if the connector hasn't synchronized any account yet. Otherwise, the"
-" ``person_id`` of the users in the synchronized accounts changes, and "
-"*Apple School Manager* creates these users a second time."
-msgstr ""
-"Setzen Sie :envvar:`student.person_id_attribute` und "
-":envvar:`staff.person_id_attribute` im Eintrag des Kontos, das die "
-"Schulen erhält, auf dieses Attribut. Setzen Sie die Schlüssel nur dann in"
-" :envvar:`defaults`, wenn der Connector noch kein Konto synchronisiert "
-"hat. Andernfalls ändert sich die ``person_id`` der Benutzer in den "
-"synchronisierten Konten, und *Apple School Manager* legt diese Benutzer "
-"ein zweites Mal an."
-
-#: ../../configuration.rst:977
-msgid ""
-"The keys apply to every school of the account, so every user that the "
-"connector uploads to the account needs a value in the attribute. If one "
-"user has no value, then the connector uploads nothing to the account and "
-"logs an error with the DN of the user. The connector stops at the first "
-"user without a value, so each run reports only one user. To list all "
-"students and teachers of a school without a value, run the command in "
-":numref:`configuration-locations-missing-person-id-listing` for each "
-"school of the account."
-msgstr ""
-"Die Schlüssel gelten für jede Schule des Kontos, daher braucht jeder "
-"Benutzer, den der Connector in das Konto hochlädt, einen Wert in dem "
-"Attribut. Wenn ein Benutzer keinen Wert hat, lädt der Connector nichts in"
-" das Konto hoch und protokolliert einen Fehler mit dem DN des Benutzers. "
-"Der Connector bricht beim ersten Benutzer ohne Wert ab, daher meldet "
-"jeder Lauf nur einen Benutzer. Um alle Schüler und Lehrer einer Schule "
-"ohne Wert aufzulisten, führen Sie für jede Schule des Kontos den Befehl "
-"in :numref:`configuration-locations-missing-person-id-listing` aus."
-
-#: ../../configuration.rst:991
-msgid ""
-"List the students and teachers of ``gym123`` without "
-"``ucsschoolRecordUID``"
-msgstr "Schüler und Lehrer von ``gym123`` ohne ``ucsschoolRecordUID`` auflisten"
-
-#: ../../configuration.rst:984
-msgid ""
-"Assign the schools to the existing locations. For more information, see "
-":ref:`configuration-locations`."
-msgstr ""
-"Ordnen Sie die Schulen den existierenden Standorten zu. Weitere "
-"Informationen finden Sie in :ref:`configuration-locations`."
-
-#: ../../configuration.rst:987
-msgid ""
-"*Apple School Manager* updates the existing users with the values that "
-"the connector sends. With anonymization enabled, which is the default, "
-"the first name becomes the username, the last name becomes ``-``, and the"
-" email address stays empty. The connector then sends the existing users "
-"without an email address. To keep the email addresses, turn anonymization"
-" off or configure a replacement value for ``email_address``. For more "
-"information, see :ref:`configuration-anonymization`."
-msgstr ""
-"*Apple School Manager* aktualisiert die existierenden Benutzer mit den "
-"Werten, die der Connector sendet. Ist die Anonymisierung aktiviert "
-"(Voreinstellung), wird der Vorname zum Benutzernamen, der Nachname zu "
-"``-``, und die E-Mail-Adresse bleibt leer. Der Connector sendet die "
-"existierenden Benutzer dann ohne E-Mail-Adresse. Um die E-Mail-Adressen "
-"zu behalten, deaktivieren Sie die Anonymisierung oder konfigurieren Sie "
-"einen Ersatzwert für ``email_address``. Weitere Informationen finden Sie "
-"in :ref:`configuration-anonymization`."
-
-#: ../../configuration.rst:1000
-msgid ""
-"The example in :numref:`configuration-locations-existing-users-listing` "
-"identifies the users of the account ``north`` by ``ucsschoolRecordUID`` "
-"and assigns ``gym123`` to the existing location with the ID ``4711``."
-msgstr ""
-"Das Beispiel in :numref:`configuration-locations-existing-users-listing` "
-"identifiziert die Benutzer des Kontos ``north`` anhand von "
-"``ucsschoolRecordUID`` und ordnet ``gym123`` dem existierenden Standort "
-"mit der ID ``4711`` zu."
-
-#: ../../configuration.rst:1004
-msgid "Use existing users and an existing location"
-msgstr "Existierende Benutzer und einen existierenden Standort verwenden"
-
-#: ../../configuration.rst:1025
-msgid "Classes"
-msgstr "Klassen"
-
-#: ../../configuration.rst:1027
-msgid ""
-"The connector uses the |UAS| class name as the ID of the class and the "
-"course, for example ``gym123-1a``. You can't assign a class to the ID of "
-"an existing class. The connector creates new classes, and the existing "
-"classes remain in *Apple School Manager*:"
-msgstr ""
-"Der Connector verwendet den |UAS|-Klassennamen als ID der Klasse und des "
-"Kurses, zum Beispiel ``gym123-1a``. Sie können eine Klasse nicht der ID "
-"einer existierenden Klasse zuordnen. Der Connector legt neue Klassen an, "
-"und die existierenden Klassen bleiben in *Apple School Manager* erhalten:"
-
-#: ../../configuration.rst:1033
-msgid ""
-"The students leave the existing classes with the first upload, because "
-"every upload replaces the class memberships of the students."
-msgstr ""
-"Mit dem ersten Upload werden die Schüler aus den existierenden Klassen "
-"entfernt, weil jeder Upload die Klassenmitgliedschaften der Schüler "
-"ersetzt."
-
-#: ../../configuration.rst:1036
-msgid ""
-"The teachers remain in the existing classes, because the connector "
-"doesn't send these classes. Teachers therefore see the existing and the "
-"new classes."
-msgstr ""
-"Die Lehrer bleiben in den existierenden Klassen, weil der Connector diese"
-" Klassen nicht sendet. Lehrer sehen deshalb die existierenden und die "
-"neuen Klassen."
-
-#: ../../configuration.rst:1040
-msgid ""
-"You can't delete classes from an SFTP upload in *Apple School Manager*, "
-"and you can't remove their teachers there."
-msgstr ""
-"In *Apple School Manager* können Sie Klassen aus einem SFTP-Upload weder "
-"löschen noch ihre Lehrer entfernen."
-
-#: ../../configuration.rst:1043
-msgid ""
-"To remove the teachers from the existing classes, upload the existing "
-"classes once with empty teacher columns. The other source or the "
-"connector can do this upload."
-msgstr ""
-"Um die Lehrer aus den existierenden Klassen zu entfernen, laden Sie die "
-"existierenden Klassen einmal mit leeren Lehrerspalten hoch. Diesen Upload"
-" kann die andere Quelle oder der Connector ausführen."
-
-#: ../../configuration.rst:1047
-msgid ""
-"If the other source can still upload, remove the teachers from the "
-"classes in the other source. Then let the other source upload one last "
-"time before the first upload of the connector."
-msgstr ""
-"Wenn die andere Quelle noch hochladen kann, entfernen Sie die Lehrer in "
-"der anderen Quelle aus den Klassen. Lassen Sie die andere Quelle dann vor"
-" dem ersten Upload des Connectors ein letztes Mal hochladen."
-
-#: ../../configuration.rst:1052
-msgid "Otherwise, proceed as follows:"
-msgstr "Andernfalls gehen Sie wie folgt vor:"
-
-#: ../../configuration.rst:1054
-msgid ""
-"Enable :envvar:`asm/store_zip` and run the synchronization. This run is "
-"the first upload of the connector. It creates the new classes, and the "
-"connector keeps the uploaded archive in :file:`/var/lib/asm/`. The "
-"connector can't create the archive without uploading it. With several "
-"accounts, the connector keeps one archive for each account. The "
-":file:`locations.csv` file in each archive lists the locations of the "
-"account."
-msgstr ""
-"Aktivieren Sie :envvar:`asm/store_zip` und führen Sie die Synchronisation"
-" aus. Dieser Lauf ist der erste Upload des Connectors. Er legt die neuen "
-"Klassen an, und der Connector speichert das hochgeladene Archiv in "
-":file:`/var/lib/asm/`. Der Connector kann das Archiv nicht erzeugen, ohne"
-" es hochzuladen. Bei mehreren Konten speichert der Connector für jedes "
-"Konto ein eigenes Archiv. Die Datei :file:`locations.csv` in jedem Archiv"
-" listet die Standorte des Kontos auf."
-
-#: ../../configuration.rst:1064
-msgid ""
-"Unpack the archive. For each existing class, add a row to "
-":file:`classes.csv` with the ``class_id``, ``course_id``, and "
-"``location_id`` of the class and empty ``instructor_id`` columns. For "
-"each course of these classes, copy its row from the :file:`courses.csv` "
-"file of the other source to the :file:`courses.csv` file of the archive. "
-"Take the IDs from the files of the other source."
-msgstr ""
-"Entpacken Sie das Archiv. Fügen Sie in :file:`classes.csv` für jede "
-"existierende Klasse eine Zeile mit ``class_id``, ``course_id`` und "
-"``location_id`` der Klasse und leeren ``instructor_id``-Spalten ein. "
-"Kopieren Sie für jeden Kurs dieser Klassen seine Zeile aus der "
-":file:`courses.csv` der anderen Quelle in die :file:`courses.csv` des "
-"Archivs. Entnehmen Sie die IDs den Dateien der anderen Quelle."
-
-#: ../../configuration.rst:1073
-msgid ""
-"Pack the files into a ZIP archive named :file:`archive.zip` and upload it"
-" with an SFTP client to the SFTP account of *Apple School Manager*. "
-"*Apple School Manager* deactivates every user that an upload doesn't "
-"contain, so the archive must contain the files of the connector in "
-"addition to the existing classes."
-msgstr ""
-"Packen Sie die Dateien in ein ZIP-Archiv mit dem Namen "
-":file:`archive.zip` und laden Sie es mit einem SFTP-Client in das SFTP-"
-"Konto von *Apple School Manager* hoch. *Apple School Manager* deaktiviert"
-" jeden Benutzer, den ein Upload nicht enthält, daher muss das Archiv "
-"zusätzlich zu den existierenden Klassen die Dateien des Connectors "
-"enthalten."
-
-#: ../../configuration.rst:1080
-msgid ""
-"Deactivate :envvar:`asm/store_zip` and delete the archives in "
-":file:`/var/lib/asm/`, because they contain personal data."
-msgstr ""
-"Deaktivieren Sie :envvar:`asm/store_zip` und löschen Sie die Archive in "
-":file:`/var/lib/asm/`, weil sie personenbezogene Daten enthalten."
-
-#: ../../configuration.rst:1084
-msgid ""
-"The next uploads of the connector don't contain the existing classes. "
-"*Apple School Manager* keeps them without teachers."
-msgstr ""
-"Die folgenden Uploads des Connectors enthalten die existierenden Klassen "
-"nicht. *Apple School Manager* behält sie, aber ohne Lehrer."
-
-#: ../../configuration.rst:1087
-#, python-brace-format
-msgid ""
-"To remove the school abbreviation from the names of the new classes, set "
-":envvar:`course_name_pattern` to ``{name}``. For more information, see "
-":ref:`configuration-course-names`."
-msgstr ""
-"Um das Schulkürzel aus den Namen der neuen Klassen zu entfernen, setzen "
-"Sie :envvar:`course_name_pattern` auf ``{name}``. Weitere Informationen "
-"finden Sie in :ref:`configuration-course-names`."
-
-#: ../../configuration.rst:1094
+#: ../../configuration.rst:752
 msgid "Select users with an LDAP filter"
 msgstr "Benutzer mit einem LDAP-Filter auswählen"
 
-#: ../../configuration.rst:1096
+#: ../../configuration.rst:754
 msgid ""
 "If the school list from :ref:`configuration-school-list` isn't specific "
 "enough, you can select the users with an LDAP filter. The connector "
@@ -1886,7 +1266,7 @@ msgstr ""
 " genug ist, können Sie die Benutzer mit einem LDAP-Filter auswählen. Der "
 "Connector wendet den Filter zusätzlich zur Schulliste an."
 
-#: ../../configuration.rst:1102
+#: ../../configuration.rst:760
 msgid ""
 "Per school. LDAP filter for the students or the teachers of the school. A"
 " filter in :envvar:`defaults` applies to every school that doesn't set "
@@ -1896,15 +1276,15 @@ msgstr ""
 "Filter in :envvar:`defaults` gilt für jede Schule, die keinen eigenen "
 "setzt."
 
-#: ../../configuration.rst:1107
+#: ../../configuration.rst:765
 msgid "empty, which selects every user."
 msgstr "leer, wodurch jeder Benutzer ausgewählt wird."
 
-#: ../../configuration.rst:1111
+#: ../../configuration.rst:769
 msgid "See :envvar:`student.ldap_filter`"
 msgstr "Siehe :envvar:`student.ldap_filter`"
 
-#: ../../configuration.rst:1113
+#: ../../configuration.rst:771
 msgid ""
 "The example in :numref:`configuration-ldap-filter-primary-address-"
 "example-listing` synchronizes only students in ``gym123`` who have a "
@@ -1912,13 +1292,13 @@ msgid ""
 msgstr ""
 "Das Beispiel in :numref:`configuration-ldap-filter-primary-address-"
 "example-listing` synchronisiert nur Schüler in ``gym123``, die eine "
-"primäre E-Mail-Adresse haben."
+"primäre E-Mailadresse haben."
 
-#: ../../configuration.rst:1117
+#: ../../configuration.rst:775
 msgid "Synchronize only the students of ``gym123`` with a primary email address"
-msgstr "Nur die Schüler von ``gym123`` mit primärer E-Mail-Adresse synchronisieren"
+msgstr "Nur die Schüler von ``gym123`` mit primärer E-Mailadresse synchronisieren"
 
-#: ../../configuration.rst:1126
+#: ../../configuration.rst:784
 msgid ""
 "The connector first selects the students or teachers of a school. It then"
 " applies the LDAP filter to that selection. The filter only needs to "
@@ -1928,7 +1308,7 @@ msgstr ""
 " wendet er den LDAP-Filter auf diese Auswahl an. Der Filter muss nur die "
 "Benutzerattribute beschreiben, die Sie auswählen möchten."
 
-#: ../../configuration.rst:1130
+#: ../../configuration.rst:788
 msgid ""
 "To verify which users a filter selects before you set it, combine it with"
 " the role of the users and run it with :command:`univention-ldapsearch`, "
@@ -1939,11 +1319,11 @@ msgstr ""
 ":command:`univention-ldapsearch` aus, wie in :numref:`configuration-ldap-"
 "filter-verify-filter-listing` gezeigt."
 
-#: ../../configuration.rst:1135
+#: ../../configuration.rst:793
 msgid "List the students of ``gym123`` who match the filter"
 msgstr "Die Schüler von ``gym123`` auflisten, auf die der Filter zutrifft"
 
-#: ../../configuration.rst:1144
+#: ../../configuration.rst:802
 msgid ""
 "An invalid LDAP filter stops the upload to the account of that school. "
 "The connector uploads nothing to that account in that case, so its data "
@@ -1961,22 +1341,3 @@ msgstr ""
 
 #~ msgid "Select :guilabel:`asm/sync_daily`."
 #~ msgstr "Wählen Sie :guilabel:`asm/sync_daily` aus."
-
-#~ msgid ""
-#~ "Per school. The name of the "
-#~ "location of the school in *Apple "
-#~ "School Manager*."
-#~ msgstr ""
-#~ "Pro Schule. Der Name des Standorts "
-#~ "der Schule in *Apple School Manager*."
-
-#~ msgid ""
-#~ "Per school. The name of the "
-#~ "location of the school in *Apple "
-#~ "School Manager*. The name must not "
-#~ "be empty."
-#~ msgstr ""
-#~ "Pro Schule. Der Name des Standorts "
-#~ "der Schule in *Apple School Manager*."
-#~ " Der Name darf nicht leer sein."
-

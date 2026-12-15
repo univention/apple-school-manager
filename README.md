@@ -33,7 +33,7 @@ Check the ci/cd configuration if you need to repeat any steps manually.
 
 ## Release a new app version
 
-* Create a new tag with the version number you want to release, e.g.: 1.1.0
+* Create a new tag `release-<version>` for the version you want to release, e.g.: `release-6.0.1`
 * Wait for the tag pipeline until it reaches the `do_release` job
 * Is everything looking good so far? The next will make the new version public!
 * Start the `do_release` job

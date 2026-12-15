@@ -27,8 +27,8 @@ msgstr ""
 "App auf."
 
 #: ../../changelog.rst:16
-msgid "v6.0.1"
-msgstr "v6.0.1"
+msgid "v6.0.1 (2026-12-15)"
+msgstr "v6.0.1 (2026-12-15)"
 
 #: ../../changelog.rst:18
 msgid ""

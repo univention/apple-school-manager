@@ -12,8 +12,8 @@ This chapter lists the changes of every released version of the app.
 
 .. _changelog-v6.0.1:
 
-v6.0.1
-======
+v6.0.1 (2026-12-15)
+===================
 
 * The upload to *Apple School Manager* failed with an SSH exception,
   because the SFTP server no longer offers the host key algorithm
